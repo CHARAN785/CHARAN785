@@ -1,23 +1,21 @@
-# Hi 👋, I'm Annangi Charan
+<h1 align="center">Hi 👋, I'm Annangi Charan</h1>
 
-## Python Developer | React Developer | GenAI Enthusiast
+<p align="center">
+  <b>Python Developer | React Developer | FastAPI | GenAI Enthusiast</b>
+</p>
 
-### 👨‍💻 About Me
-- 🎓 B.Tech CSE Graduate
-- 💻 Python Developer
-- 🌱 Currently learning React.js and FastAPI
-- 🚀 Building AI and Full Stack Projects
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=700&lines=Python+Developer;React+Developer;FastAPI+Developer;GenAI+Enthusiast;Full+Stack+Developer" />
+</p>
 
-### 🛠 Skills
-- Python
-- React.js
-- FastAPI
-- JavaScript
-- HTML
-- CSS
-- Git
-- GitHub
-- PostgreSQL
+---
 
-### 📫 Contact
-Email: charananngi7@gmail.com
+### toolkit.load()
+
+```txt
+LANGUAGES     Python • JavaScript • SQL
+AI / ML       GenAI • LLMs • Prompt Engineering
+BACKEND       FastAPI • REST APIs
+FRONTEND      React.js • HTML • CSS
+DATABASE      PostgreSQL
+TOOLS         Git • GitHub • VS Code
