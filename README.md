@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Annangi Charan</h1>
 
-<p align="center">
-  <b>Python Developer | React Developer | FastAPI | GenAI Enthusiast</b>
-</p>
+<h3 align="center">Python Developer | React Developer | FastAPI | GenAI Enthusiast</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=700&lines=Python+Developer;React+Developer;FastAPI+Developer;GenAI+Enthusiast;Full+Stack+Developer" />
@@ -10,12 +8,51 @@
 
 ---
 
-### toolkit.load()
+## 👨‍💻 About Me
 
-```txt
-LANGUAGES     Python • JavaScript • SQL
-AI / ML       GenAI • LLMs • Prompt Engineering
-BACKEND       FastAPI • REST APIs
-FRONTEND      React.js • HTML • CSS
-DATABASE      PostgreSQL
-TOOLS         Git • GitHub • VS Code
+- 🎓 B.Tech CSE Graduate
+- 💻 Python Developer
+- 🌱 Learning React.js, FastAPI & AI
+- 🚀 Building AI & Full Stack Projects
+- 📍 India
+
+---
+
+## 🛠️ Tech Stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,react,fastapi,js,html,css,git,github,vscode,postgresql" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=CHARAN785&show_icons=true&theme=tokyonight"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CHARAN785&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=CHARAN785&theme=tokyonight"/>
+
+</p>
+
+---
+
+## 📫 Connect With Me
+
+- 📧 Email: chararanannangi7@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/your-linkedin
+
+---
+
+⭐ Thanks for visiting my profile!
