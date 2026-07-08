@@ -51,7 +51,7 @@
 ## 📫 Connect With Me
 
 - 📧 Email: chararanannangi7@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/your-linkedin
+- 💼 LinkedIn: https://www.linkedin.com/in/charan-annangi-b29b38349/
 
 ---
 
